@@ -1,4 +1,4 @@
-# Bili Plugins Media Offload
+# Bili Media Offload
 
 Free WordPress plugin for wordpress.org. Requires WordPress 6.6 and PHP 7.4. Text domain and slug: `bili-media-offload`.
 
@@ -47,4 +47,4 @@ One flat file per feature, no subfolders. Classes load through a Composer classm
 - Storage requests are billed, so the UI never polls or refetches them.
 - Provider methods return `WP_Error`; only queue workers throw.
 - A new provider is a class with an `ID` and `Offload::PROVIDER_METHODS`, added with `bilimo_offload_providers` and the JS filter `bilimo_offload_provider_panels`.
-- Bili Plugins Media Dedupler connects only through hooks: `bilimd_attachment_variant_url_sets`, `bilimd_attachment_stored_variant_urls`, `bilimd_protected_meta_keys`, `bilimo_protected_meta_keys`, `bilimo_local_files_restored`.
+- Bili Media Dedupler connects only through hooks: `bilimd_attachment_variant_url_sets`, `bilimd_attachment_stored_variant_urls`, `bilimd_protected_meta_keys`, `bilimo_protected_meta_keys`, `bilimo_local_files_restored`.

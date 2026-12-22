@@ -39,7 +39,7 @@ class Admin {
 	 */
 	public static function register_menu(): void {
 		add_media_page(
-			__( 'Bili Plugins Media Offload', 'bili-media-offload' ),
+			__( 'Bili Media Offload', 'bili-media-offload' ),
 			__( 'Media Offload', 'bili-media-offload' ),
 			Utils::CAPABILITY,
 			self::PAGE,
@@ -121,7 +121,7 @@ class Admin {
 
 		printf(
 			'<div class="notice notice-warning is-dismissible"><p>%s</p></div>',
-			esc_html__( 'Bili Plugins Media Offload is not running because Media Library Manager is active. Deactivate Media Library Manager to use it.', 'bili-media-offload' )
+			esc_html__( 'Bili Media Offload is not running because Media Library Manager is active. Deactivate Media Library Manager to use it.', 'bili-media-offload' )
 		);
 	}
 }

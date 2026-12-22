@@ -197,7 +197,7 @@ class Offload {
 		add_filter( 'wp_calculate_image_srcset', array( self::class, 'filter_srcset' ), 10, 5 );
 		add_filter( 'bilimo_attachment_delivery_url', array( self::class, 'filter_delivery_url' ), 10, 2 );
 
-		// Bili Plugins Media Dedupler, when it is active: find and write offloaded URLs, and protect the offload record.
+		// Bili Media Dedupler, when it is active: find and write offloaded URLs, and protect the offload record.
 		add_filter( 'bilimd_attachment_variant_url_sets', array( self::class, 'filter_variant_url_sets' ), 10, 3 );
 		add_filter( 'bilimd_attachment_stored_variant_urls', array( self::class, 'filter_stored_variant_urls' ), 10, 3 );
 		add_filter( 'bilimd_protected_meta_keys', array( self::class, 'filter_protected_meta_keys' ) );
@@ -1912,7 +1912,7 @@ class Offload {
 	}
 
 	/*
-	 * Bili Plugins Media Dedupler integration.
+	 * Bili Media Dedupler integration.
 	 */
 
 	/**

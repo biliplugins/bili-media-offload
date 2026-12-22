@@ -1,4 +1,4 @@
-=== Bili Plugins Media Offload ===
+=== Bili Media Offload ===
 Contributors: biliplugins
 Tags: amazon s3, cloudflare r2, offload media, cloud storage, media library
 Requires at least: 6.6
@@ -12,7 +12,7 @@ Offload media to Amazon S3 or Cloudflare R2, serve it from there, and bring your
 
 == Description ==
 
-**Bili Plugins Media Offload** copies your Media Library to your own Amazon S3 or Cloudflare R2 bucket and loads images from there on your site.
+**Bili Media Offload** copies your Media Library to your own Amazon S3 or Cloudflare R2 bucket and loads images from there on your site.
 
 **Features:**
 
@@ -64,7 +64,7 @@ This service is provided by Cloudflare: [terms](https://www.cloudflare.com/terms
 
 == Installation ==
 
-1. In WordPress, go to **Plugins → Add New Plugin**, search for "Bili Plugins Media Offload", then install and activate it.
+1. In WordPress, go to **Plugins → Add New Plugin**, search for "Bili Media Offload", then install and activate it.
 2. Go to **Media → Media Offload** and turn on offloading.
 3. Choose Amazon S3 or Cloudflare R2 and enter your credentials.
 4. Choose or create a bucket. It must be publicly readable for images to load.
