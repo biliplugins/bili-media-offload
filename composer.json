@@ -1,0 +1,22 @@
+{
+	"name": "biliplugins/bili-media-offload",
+	"description": "Offload media to Amazon S3 or Cloudflare R2.",
+	"type": "wordpress-plugin",
+	"license": "GPL-2.0-or-later",
+	"autoload": {
+		"classmap": [
+			"src/"
+		]
+	},
+	"require": {
+		"php": ">=7.4",
+		"woocommerce/action-scheduler": "^3.9"
+	},
+	"config": {
+		"autoloader-suffix": "BiliMediaOffload",
+		"preferred-install": "dist",
+		"platform": {
+			"php": "7.4"
+		}
+	}
+}

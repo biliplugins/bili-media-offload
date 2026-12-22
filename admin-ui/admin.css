@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+#bilimo-root h1,
+#bilimo-root h3,
+#bilimo-root p {
+	margin: 0;
+	padding: 0;
+}
+
+.bilimo-ui,
+.bilimo-ui *,
+.bilimo-ui ::before,
+.bilimo-ui ::after {
+	border-width: 0;
+	border-style: solid;
+	border-color: currentcolor;
+}

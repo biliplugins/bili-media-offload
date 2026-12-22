@@ -1,0 +1,7 @@
+bili-media-offload/.*
+bili-media-offload/CLAUDE.md
+bili-media-offload/phpcs.xml.dist
+bili-media-offload/node_modules/*
+bili-media-offload/build/*
+*.DS_Store
+*.map
