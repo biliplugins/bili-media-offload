@@ -384,6 +384,7 @@ class Amazon_S3 {
 	 * @return string
 	 */
 	public static function get_host( string $region ): string {
+		// phpcs:ignore PluginCheck.CodeAnalysis.Offloading.OffloadedContent -- Host of the S3 storage API the user connects to; no scripts or styles are loaded from it.
 		return self::DEFAULT_REGION === $region ? 's3.amazonaws.com' : 's3.' . rawurlencode( $region ) . '.amazonaws.com';
 	}
 }

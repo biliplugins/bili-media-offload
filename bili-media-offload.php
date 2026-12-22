@@ -4,7 +4,7 @@
  * Plugin URI:        https://biliplugins.com/
  * Description:       Offload media to Amazon S3 or Cloudflare R2 and serve it from there. Bring your files back any time.
  * Version:           1.0.0
- * Requires at least: 6.1
+ * Requires at least: 6.6
  * Requires PHP:      7.4
  * Author:            Bili Plugins
  * Author URI:        https://biliplugins.com/

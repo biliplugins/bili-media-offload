@@ -134,7 +134,7 @@ const AmazonS3 = ( { children } ) => {
 						'Connect an AWS account to choose a bucket for your media.',
 						'bili-media-offload'
 					) }
-					helpUrl="https://biliplugins.com/how-to-get-your-aws-access-key-id-secret-access-key-for-bili-media-offload/"
+					helpUrl="https://biliplugins.com/how-to-get-your-aws-access-key-id-secret-access-key-for-media-library-manager/"
 					helpLabel={ __(
 						'How to get AWS credentials?',
 						'bili-media-offload'

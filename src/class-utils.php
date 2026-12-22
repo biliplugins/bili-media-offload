@@ -410,7 +410,8 @@ class Utils {
 		$body    = '';
 		$headers = array();
 		if ( $provider::DEFAULT_REGION !== $region ) {
-			$body                    = sprintf(
+			$body = sprintf(
+				// phpcs:ignore PluginCheck.CodeAnalysis.Offloading.OffloadedContent -- XML namespace of an S3 API request, not a loaded file.
 				'<CreateBucketConfiguration xmlns="http://s3.amazonaws.com/doc/2006-03-01/"><LocationConstraint>%s</LocationConstraint></CreateBucketConfiguration>',
 				esc_xml( $region )
 			);
