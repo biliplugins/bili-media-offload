@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name:       Bili Media Offload
- * Plugin URI:        https://biliplugins.com/
+ * Plugin URI:        https://www.medialibrarymanager.com/
  * Description:       Offload media to Amazon S3 or Cloudflare R2 and serve it from there. Bring your files back any time.
  * Version:           1.0.0
  * Requires at least: 6.6
